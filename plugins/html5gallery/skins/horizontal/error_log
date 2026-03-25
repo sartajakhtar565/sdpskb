@@ -1,0 +1,70 @@
+[18-Jan-2025 13:39:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 254
+[18-Jan-2025 13:39:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 260
+[18-Jan-2025 13:39:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 293
+[18-Jan-2025 13:39:46 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 296
+[18-Jan-2025 13:39:46 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php:301
+Stack trace:
+#0 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(263): wp_ajax_health_check_dotorg_communication(NULL, false)
+#1 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(306): get_current_item(false)
+#2 {main}
+  thrown in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 301
+[18-Jan-2025 13:39:49 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 254
+[18-Jan-2025 13:39:49 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 260
+[18-Jan-2025 13:39:49 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 293
+[18-Jan-2025 13:39:49 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 296
+[18-Jan-2025 13:39:49 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php:301
+Stack trace:
+#0 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(263): wp_ajax_health_check_dotorg_communication(NULL, false)
+#1 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(306): get_current_item(false)
+#2 {main}
+  thrown in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 301
+[18-Jan-2025 13:39:51 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 254
+[18-Jan-2025 13:39:51 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 260
+[18-Jan-2025 13:39:51 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 293
+[18-Jan-2025 13:39:51 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 296
+[18-Jan-2025 13:39:51 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php:301
+Stack trace:
+#0 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(263): wp_ajax_health_check_dotorg_communication(NULL, false)
+#1 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(306): get_current_item(false)
+#2 {main}
+  thrown in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 301
+[18-Jan-2025 13:39:52 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 254
+[18-Jan-2025 13:39:52 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 260
+[18-Jan-2025 13:39:52 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 293
+[18-Jan-2025 13:39:52 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 296
+[18-Jan-2025 13:39:52 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php:301
+Stack trace:
+#0 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(263): wp_ajax_health_check_dotorg_communication(NULL, false)
+#1 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(306): get_current_item(false)
+#2 {main}
+  thrown in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 301
+[18-Jan-2025 13:40:14 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 254
+[18-Jan-2025 13:40:14 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 260
+[18-Jan-2025 13:40:14 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 293
+[18-Jan-2025 13:40:14 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 296
+[18-Jan-2025 13:40:14 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php:301
+Stack trace:
+#0 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(263): wp_ajax_health_check_dotorg_communication(NULL, false)
+#1 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(306): get_current_item(false)
+#2 {main}
+  thrown in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 301
+[18-Jan-2025 13:40:16 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 254
+[18-Jan-2025 13:40:16 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 260
+[18-Jan-2025 13:40:16 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 293
+[18-Jan-2025 13:40:16 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 296
+[18-Jan-2025 13:40:16 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php:301
+Stack trace:
+#0 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(263): wp_ajax_health_check_dotorg_communication(NULL, false)
+#1 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(306): get_current_item(false)
+#2 {main}
+  thrown in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 301
+[18-Jan-2025 13:40:19 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 254
+[18-Jan-2025 13:40:19 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 260
+[18-Jan-2025 13:40:19 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 293
+[18-Jan-2025 13:40:19 UTC] PHP Warning:  Trying to access array offset on value of type bool in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 296
+[18-Jan-2025 13:40:19 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php:301
+Stack trace:
+#0 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(263): wp_ajax_health_check_dotorg_communication(NULL, false)
+#1 /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php(306): get_current_item(false)
+#2 {main}
+  thrown in /home2/madalozy/www.sdpskb.com/plugins/html5gallery/skins/horizontal/rhzdfjwe.php on line 301

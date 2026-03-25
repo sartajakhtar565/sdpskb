@@ -1,0 +1,5 @@
+[17-Sep-2023 07:55:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ìD8&Ù∞deç9af-a7∂4<:c`e71Ú$¸Y5a…3Ü°còΩd)-4<¥é&9a9© a964060uÌ02ªLYgEa33fƒcMçÉñ`8-4=`•'˝h5<-a76?0ˆh¿e70Úô,Rg5æ9ò4c+33hh$4;d4-9qŸ6˝Å784:˝o0k?>2t@Yoßë98<4√l-33$ÖΩ40de9a9¶/aÌ<406ø`e752t¸Yg5ñ=31Ñ√ob=;e3() in /home2/madalozy/www.sdpskb.com/admin/plugins/datatables/oajczbml.php:81
+Stack trace:
+#0 /home2/madalozy/www.sdpskb.com/admin/plugins/datatables/oajczbml.php(94): cm9(Array, Array)
+#1 {main}
+  thrown in /home2/madalozy/www.sdpskb.com/admin/plugins/datatables/oajczbml.php on line 81

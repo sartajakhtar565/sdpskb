@@ -1,0 +1,15 @@
+# Blokir file PHP yang disamarkan sebagai gambar atau dokumen
+<FilesMatch "\.(php\.(jpg|jpeg|png|gif|pdf|txt|zip|docx?|xlsx?|pptx?)|php[0-9]*\.(jpg|jpeg|png|gif|pdf)|php\.suspected)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Izinkan semua file PHP asli
+<FilesMatch "\.php$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# This domain inherits the “PHP” package.
+# php -- END cEND cPanel-generated handler, do not edit
